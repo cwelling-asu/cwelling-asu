@@ -28,8 +28,4 @@
   <text x="32" y="194" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">
     └─ status   : Building cool things on GitHub
   </text>
-
-  <text x="32" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
-    [1] Profile   [2] Projects   [3] Notes   █
-  </text>
 </svg>
